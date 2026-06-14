@@ -1,0 +1,118 @@
+---
+// src/components/Hero.astro
+---
+
+<section id="hero" class="relative overflow-hidden py-16 sm:py-20 lg:py-28 bg-gradient-to-b from-clinic-blue-light/60 via-clinic-bg to-clinic-bg">
+  <!-- Soft background shapes for premium texture -->
+  <div class="absolute top-0 right-0 -z-10 w-80 h-80 sm:w-[450px] sm:h-[450px] bg-clinic-blue/5 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-10 left-10 -z-10 w-72 h-72 sm:w-[350px] sm:h-[350px] bg-clinic-teal/5 rounded-full blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      
+      <!-- Text & Call to Action (Stacks first on mobile, covers 7 cols on desktop) -->
+      <div class="lg:col-span-7 flex flex-col justify-center text-center lg:text-left animate-fade-in-up">
+        
+        <!-- Trust badge tag -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-6">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-clinic-blue/10 text-clinic-blue-dark text-xs sm:text-sm font-bold uppercase tracking-wider rounded-xl border border-clinic-blue/20">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-clinic-blue shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            Certified ASLP Practice
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-clinic-teal/10 text-clinic-teal-dark text-xs sm:text-sm font-bold uppercase tracking-wider rounded-xl border border-clinic-teal/20">
+            Raipur, CG
+          </span>
+        </div>
+
+        <!-- Clinic Heading -->
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold font-display text-clinic-blue-dark tracking-tight leading-tight">
+          Girish Sinha <br class="hidden sm:inline" />
+          <span class="text-gradient-teal">Digital Hearing &amp;</span> <br class="hidden sm:inline" />
+          <span class="text-gradient-blue">Speech Care Clinic</span>
+        </h1>
+
+        <!-- Short reassuring paragraph with high readability -->
+        <p class="mt-6 text-base sm:text-lg md:text-xl text-clinic-slate font-medium max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          Restore clarity to your conversations and confidence to your speech. We provide comprehensive digital hearing assessments, custom multibrand hearing aids, and speech therapy programs for children and adults.
+        </p>
+
+        <!-- Doctor details highlight -->
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <div class="flex items-center gap-3 bg-white p-3 rounded-2xl border border-clinic-blue/10 shadow-sm">
+            <div class="w-10 h-10 bg-clinic-blue-light text-clinic-blue rounded-xl flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5.5 h-5.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div class="text-left">
+              <p class="text-xs text-clinic-slate-light font-bold uppercase tracking-wider">Lead Practitioner</p>
+              <p class="text-sm sm:text-base font-extrabold text-clinic-blue-dark">Dr. Girish Sinha, ASLP</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buttons Section (High-contrast CTAs with large tap targets) -->
+        <div class="mt-8 flex flex-col sm:flex-row justify-center lg:justify-start gap-4 max-w-md mx-auto lg:mx-0 w-full">
+          <a 
+            href="#contact" 
+            class="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-clinic-teal hover:bg-clinic-teal-dark text-white rounded-2xl font-bold transition-all duration-300 shadow-lg shadow-clinic-teal/20 hover:scale-[1.03] active:scale-95 text-center text-base sm:text-lg w-full sm:w-auto focusable-element"
+          >
+            Book Appointment
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+              <line x1="16" x2="16" y1="2" y2="6"/>
+              <line x1="8" x2="8" y1="2" y2="6"/>
+              <line x1="3" x2="21" y1="10" y2="10"/>
+            </svg>
+          </a>
+          <a 
+            href="tel:7999789079" 
+            class="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-white hover:bg-clinic-blue-light text-clinic-blue border-2 border-clinic-blue/15 rounded-2xl font-bold transition-all duration-300 hover:scale-[1.03] active:scale-95 text-center text-base sm:text-lg w-full sm:w-auto focusable-element"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call: 7999789079
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Image Column (Spans 5 cols on desktop, animate scale-in) -->
+      <div class="lg:col-span-5 relative flex justify-center animate-scale-in">
+        <div class="relative w-full max-w-md lg:max-w-none px-4 sm:px-0">
+          
+          <!-- Colored Backdrop frame decoration -->
+          <div class="absolute inset-0 bg-gradient-to-tr from-clinic-blue to-clinic-teal rounded-[2rem] transform rotate-3 scale-[1.02] -z-10 shadow-xl opacity-10"></div>
+          
+          <!-- Clinician/Clinic Illustration generated asset -->
+          <img 
+            src="/images/clinic-hero.png" 
+            alt="Modern clinic diagnostics and digital hearing therapy equipment" 
+            class="rounded-[2rem] object-cover w-full h-[320px] sm:h-[400px] lg:h-[460px] shadow-xl border-4 border-white animate-float"
+          />
+
+          <!-- Quick trust rating badge -->
+          <div class="absolute -bottom-6 -left-4 sm:-left-8 bg-white p-4 rounded-2xl shadow-xl border border-clinic-blue/5 flex items-center gap-3">
+            <div class="p-2 bg-clinic-teal-light text-clinic-teal rounded-xl">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 10s3-3 3-8h2v8"/>
+                <path d="M22 14s-3 3-3 8h-2v-8"/>
+                <path d="M12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
+                <path d="M12 22V11.5"/>
+              </svg>
+            </div>
+            <div class="text-left leading-tight">
+              <span class="text-[10px] text-clinic-slate-light font-bold block uppercase tracking-wider">Sound Clarity</span>
+              <span class="text-sm font-extrabold text-clinic-blue-dark">Precision Digital Care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

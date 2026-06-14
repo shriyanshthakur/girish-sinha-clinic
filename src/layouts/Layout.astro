@@ -1,0 +1,64 @@
+---
+// src/layouts/Layout.astro
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Girish Sinha Digital Hearing & Speech Care Clinic | Audiology & Speech Therapy, Raipur",
+  description = "Consult Dr. Girish Sinha (ASLP) at Girish Sinha Digital Hearing & Speech Care Clinic in Laxmi Nagar, Raipur, Chhattisgarh. Specializing in digital hearing tests, custom multibrand hearing aids, speech therapy, and tinnitus management. Call 7999789079.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Primary Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta
+      name="keywords"
+      content="Dr. Girish Sinha, ASLP, Hearing Clinic Raipur, Speech Therapy Raipur, Digital Hearing Aids Raipur, Hearing Test Raipur, Laxmi Nagar Raipur, Tinnitus Raipur, Hearing Clinic Chhattisgarh"
+    />
+    <meta name="author" content="Girish Sinha Digital Hearing & Speech Care Clinic" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://digitalhearingandspeechcareclinic.com/" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/images/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content="/images/og-image.jpg" />
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body
+    class="bg-clinic-bg text-clinic-slate font-sans antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-clinic-teal selection:text-white"
+  >
+    <!-- Skip to main content link for keyboard accessibility -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2.5 focus:bg-clinic-teal focus:text-white focus:font-bold focus:rounded-xl focus:shadow-lg focusable-element"
+    >
+      Skip to content
+    </a>
+
+    <slot />
+  </body>
+</html>

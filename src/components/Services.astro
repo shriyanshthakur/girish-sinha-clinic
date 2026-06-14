@@ -1,0 +1,130 @@
+---
+// src/components/Services.astro
+
+const services = [
+  {
+    title: "Hearing Tests & Evaluations",
+    description: "Comprehensive diagnostics using advanced digital audiograms, tympanometry, and speech audiometry to determine precise hearing thresholds.",
+    icon: "microphone"
+  },
+  {
+    title: "Digital Hearing Aids",
+    description: "Premium multibrand hearing aids configured for your specific loss profile. Invisible-in-the-canal (IIC), receiver-in-canal (RIC), and rechargeable models.",
+    icon: "hearing-aid"
+  },
+  {
+    title: "Speech Therapy",
+    description: "Specialized rehabilitation programs addressing stuttering, speech sound disorders, language delays, voice rehabilitation, and post-stroke communication care.",
+    icon: "chat"
+  },
+  {
+    title: "Tinnitus Management",
+    description: "Therapeutic sound conditioning, counseling, and customized hearing aid features designed to mask and alleviate persistent ringing in the ears.",
+    icon: "wave"
+  },
+  {
+    title: "Pediatric & Adult Hearing Care",
+    description: "Specialized diagnostic approaches and therapy tailored for children, alongside comprehensive geriatric audiology to support aging adults.",
+    icon: "users"
+  },
+  {
+    title: "Custom Ear Molds",
+    description: "Custom-crafted ear molds for hearing aids, swimmer plugs, and professional sound attenuators, ensuring a perfect physical fit and seal.",
+    icon: "disc"
+  }
+];
+---
+
+<section id="services" class="py-16 sm:py-24 bg-clinic-blue-light/50 border-y border-clinic-blue/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-clinic-blue mb-3 block">
+        Our Services
+      </span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-clinic-blue-dark tracking-tight leading-tight">
+        Comprehensive Hearing &amp; Speech Care Solutions
+      </h2>
+      <p class="mt-4 text-base sm:text-lg text-clinic-slate leading-relaxed">
+        Providing custom-tailored clinical diagnostics and therapeutic interventions designed to help you hear, connect, and express yourself with clarity.
+      </p>
+    </div>
+
+    <!-- Grid Layout -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {services.map((service) => (
+        <div class="bg-white p-6 sm:p-8 rounded-[2rem] border border-clinic-blue/5 shadow-sm hover:shadow-md hover:border-clinic-blue/15 transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-5">
+            <!-- Icon Containers -->
+            <div class="w-12 h-12 rounded-2xl bg-clinic-blue-light text-clinic-blue flex items-center justify-center transition-colors group-hover:bg-clinic-teal-light group-hover:text-clinic-teal shrink-0">
+              {service.icon === "microphone" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                  <path d="M19 10v1a7 7 0 0 1-14 0v-1"/>
+                  <line x1="12" x2="12" y1="19" y2="22"/>
+                </svg>
+              )}
+              {service.icon === "hearing-aid" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 10s3-3 3-8h2v8"/>
+                  <path d="M22 14s-3 3-3 8h-2v-8"/>
+                  <path d="M12 6.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"/>
+                </svg>
+              )}
+              {service.icon === "chat" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              )}
+              {service.icon === "wave" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 10c2.5-3 5.5-3 8 0s5.5 3 8 0"/>
+                  <path d="M6 14c1.5-1.8 3.5-1.8 5 0s3.5 1.8 5 0"/>
+                  <path d="M10 18c.5-.6 1.5-.6 2 0"/>
+                </svg>
+              )}
+              {service.icon === "users" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              )}
+              {service.icon === "disc" && (
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="4"/>
+                </svg>
+              )}
+            </div>
+
+            <!-- Service Info -->
+            <div>
+              <h3 class="text-xl font-bold text-clinic-blue-dark tracking-tight">{service.title}</h3>
+              <p class="mt-3 text-base text-clinic-slate leading-relaxed">{service.description}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Brands Spotlight Notice (Premium Callout) -->
+    <div class="mt-12 sm:mt-16 bg-white p-6 sm:p-8 rounded-[2rem] border border-clinic-teal/15 shadow-sm max-w-4xl mx-auto flex flex-col sm:flex-row items-center gap-6">
+      <div class="w-14 h-14 bg-clinic-teal/10 text-clinic-teal-dark rounded-2xl flex items-center justify-center shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+      </div>
+      <div class="text-center sm:text-left leading-relaxed">
+        <h4 class="text-base sm:text-lg font-bold text-clinic-blue-dark">Custom Multibrand Hearing Aids Available</h4>
+        <p class="text-sm sm:text-base text-clinic-slate mt-1.5">
+          We prescribe and program custom digital hearing aids from leading international brands including <strong class="text-clinic-blue font-bold">Signia, Phonak, ReSound, Widex, and Oticon</strong>. Every fitting is fine-tuned to match your personal audiometric curve.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>

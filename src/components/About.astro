@@ -1,0 +1,139 @@
+---
+// src/components/About.astro
+---
+
+<section id="about" class="py-16 sm:py-24 bg-white relative">
+  <!-- Accent vector details -->
+  <div class="absolute top-1/2 left-0 -z-10 w-64 h-64 bg-clinic-blue-light/40 rounded-full blur-2xl"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Graphic & Stats Column (Spans 5 on desktop) -->
+      <div class="lg:col-span-5 relative order-last lg:order-first">
+        <div class="bg-gradient-to-tr from-clinic-blue-light to-white p-6 sm:p-8 rounded-[2rem] border border-clinic-blue/10 shadow-lg">
+          <div class="space-y-6">
+            <!-- Icon -->
+            <div class="w-12 h-12 bg-clinic-blue text-white rounded-2xl flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+
+            <!-- Practitioner Credentials Box -->
+            <div class="border-l-4 border-clinic-teal pl-4 py-1">
+              <h3 class="text-lg font-bold text-clinic-blue-dark">Dr. Girish Sinha, ASLP</h3>
+              <p class="text-sm text-clinic-teal-dark font-semibold">Audiology &amp; Speech-Language Pathologist</p>
+            </div>
+
+            <p class="text-base text-clinic-slate leading-relaxed">
+              Dr. Girish Sinha holds a professional degree in Audiology and Speech-Language Pathology (ASLP) and has dedicated his career to delivering clinical excellence in hearing diagnostics, customized device fittings, and speech rehabilitation.
+            </p>
+
+            <!-- Key Clinic Strengths -->
+            <div class="grid grid-cols-2 gap-4 pt-4 border-t border-clinic-blue/5">
+              <div>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-clinic-blue">100%</span>
+                <span class="text-xs font-bold text-clinic-slate-light uppercase tracking-wider">Digital Assessment</span>
+              </div>
+              <div>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-clinic-teal">Multibrand</span>
+                <span class="text-xs font-bold text-clinic-slate-light uppercase tracking-wider">Hearing Aid Access</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Us Content Column (Spans 7 on desktop) -->
+      <div class="lg:col-span-7 flex flex-col justify-center">
+        <!-- Section label -->
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-clinic-teal mb-3 block text-center lg:text-left">
+          About Dr. Girish Sinha
+        </span>
+        
+        <!-- Section title -->
+        <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-clinic-blue-dark tracking-tight leading-tight text-center lg:text-left">
+          Dedicated to Enhancing Your <span class="text-gradient-teal">Hearing</span> &amp; <span class="text-gradient-blue">Speech Health</span>
+        </h2>
+
+        <p class="mt-6 text-base sm:text-lg text-clinic-slate leading-relaxed text-center lg:text-left">
+          At Girish Sinha Digital Hearing &amp; Speech Care Clinic, we believe that communication is the foundation of human connection. We are committed to diagnosing, treating, and managing hearing loss and speech difficulties with empathy, professionalism, and advanced technical knowledge.
+        </p>
+
+        <!-- Detailed lists of clinic values -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-clinic-blue-light text-clinic-blue rounded-xl flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-clinic-blue-dark">Comprehensive Care</h4>
+              <p class="text-sm text-clinic-slate-light mt-1">From initial diagnostic audiograms to speech therapy programs, we cover every step of your recovery journey.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-clinic-teal-light text-clinic-teal rounded-xl flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>
+                <line x1="16" x2="2" y1="8" y2="22"/>
+                <line x1="17.5" x2="9" y1="15" y2="23.5"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-clinic-blue-dark">Modern Digital Tech</h4>
+              <p class="text-sm text-clinic-slate-light mt-1">We utilize cutting-edge digital audiometers and diagnostic speech setups for highly accurate evaluations.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-clinic-teal-light text-clinic-teal rounded-xl flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v8"/>
+                <path d="M8 12h8"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-clinic-blue-dark">Patient-First Philosophy</h4>
+              <p class="text-sm text-clinic-slate-light mt-1">We create cozy, stress-free clinical settings so both elderly patients and children feel at ease.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="w-10 h-10 bg-clinic-blue-light text-clinic-blue rounded-xl flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-clinic-blue-dark">Multibrand Support</h4>
+              <p class="text-sm text-clinic-slate-light mt-1">Access custom solutions from leading global hearing aid manufacturers to fit your budget and lifestyle.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center lg:text-left">
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 text-base font-extrabold text-clinic-blue hover:text-clinic-teal transition-colors focusable-element p-1 rounded-md"
+          >
+            Visit Our Raipur Clinic
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

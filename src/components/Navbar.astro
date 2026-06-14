@@ -1,0 +1,131 @@
+---
+// src/components/Navbar.astro
+---
+
+<header class="sticky top-0 z-40 w-full transition-all duration-300 glass-panel border-b border-clinic-blue/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20 sm:h-24">
+      
+      <!-- Brand Logo / Clinic Title -->
+      <a href="#" class="flex items-center gap-3 shrink-0 focusable-element rounded-lg p-1 group">
+        <!-- Logo Icon: Abstract Audio + Care Shape -->
+        <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-tr from-clinic-blue to-clinic-teal rounded-2xl flex items-center justify-center text-white shadow-md shadow-clinic-blue/15 transition-transform group-hover:scale-105">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+            <path d="M19 10v1a7 7 0 0 1-14 0v-1"/>
+            <line x1="12" x2="12" y1="19" y2="22"/>
+          </svg>
+        </div>
+        <div class="text-left leading-tight">
+          <span class="block text-base sm:text-xl font-extrabold font-display text-clinic-blue-dark tracking-tight">
+            Girish Sinha
+          </span>
+          <span class="block text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-clinic-teal">
+            Hearing &amp; Speech Care
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (Accessible Font Sizes & Focus States) -->
+      <nav class="hidden md:flex items-center gap-8" aria-label="Main Navigation">
+        <a href="#about" class="text-base font-semibold text-clinic-slate hover:text-clinic-blue transition-colors focusable-element rounded-md px-2 py-1">About Us</a>
+        <a href="#services" class="text-base font-semibold text-clinic-slate hover:text-clinic-blue transition-colors focusable-element rounded-md px-2 py-1">Services</a>
+        <a href="#contact" class="text-base font-semibold text-clinic-slate hover:text-clinic-blue transition-colors focusable-element rounded-md px-2 py-1">Contact &amp; Location</a>
+      </nav>
+
+      <!-- Desktop Contact CTA -->
+      <div class="hidden md:flex items-center gap-4">
+        <a 
+          href="tel:7999789079" 
+          class="inline-flex items-center gap-2 px-5 py-2.5 bg-clinic-blue hover:bg-clinic-blue-dark text-white text-sm sm:text-base font-bold rounded-xl shadow-md shadow-clinic-blue/10 transition-all duration-300 hover:scale-105 active:scale-95 focusable-element"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call: 7999789079
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button 
+        type="button" 
+        id="mobile-menu-btn" 
+        class="inline-flex md:hidden items-center justify-center p-2.5 text-clinic-blue-dark hover:text-clinic-teal bg-clinic-blue-light/50 border border-clinic-blue/10 rounded-xl focusable-element transition-colors"
+        aria-expanded="false" 
+        aria-controls="mobile-menu"
+        aria-label="Toggle Navigation Menu"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" x2="20" y1="12" y2="12"></line>
+          <line x1="4" x2="20" y1="6" y2="6"></line>
+          <line x1="4" x2="20" y1="18" y2="18"></line>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" x2="6" y1="6" y2="18"></line>
+          <line x1="6" x2="18" y1="6" y2="18"></line>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <div 
+    id="mobile-menu" 
+    class="hidden md:hidden w-full bg-white border-t border-clinic-blue/5 shadow-xl transition-all duration-300 max-h-[350px] overflow-y-auto"
+  >
+    <div class="px-4 py-6 space-y-4 flex flex-col">
+      <a href="#about" class="text-lg font-bold text-clinic-blue-dark py-2 hover:text-clinic-teal focusable-element border-b border-clinic-blue-light">About Us</a>
+      <a href="#services" class="text-lg font-bold text-clinic-blue-dark py-2 hover:text-clinic-teal focusable-element border-b border-clinic-blue-light">Services</a>
+      <a href="#contact" class="text-lg font-bold text-clinic-blue-dark py-2 hover:text-clinic-teal focusable-element border-b border-clinic-blue-light">Contact &amp; Location</a>
+      <div class="pt-4 flex flex-col gap-3">
+        <a 
+          href="tel:7999789079" 
+          class="inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-clinic-blue hover:bg-clinic-blue-dark text-white font-extrabold rounded-2xl shadow-md text-center focusable-element"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call: 7999789079
+        </a>
+        <a 
+          href="tel:7354431916" 
+          class="inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-clinic-teal hover:bg-clinic-teal-dark text-white font-extrabold rounded-2xl shadow-md text-center focusable-element"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call: 7354431916
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const openIcon = document.getElementById("menu-icon-open");
+  const closeIcon = document.getElementById("menu-icon-close");
+
+  if (mobileMenuBtn && mobileMenu && openIcon && closeIcon) {
+    mobileMenuBtn.addEventListener("click", () => {
+      const isExpanded = mobileMenuBtn.getAttribute("aria-expanded") === "true";
+      mobileMenuBtn.setAttribute("aria-expanded", !isExpanded ? "true" : "false");
+      mobileMenu.classList.toggle("hidden");
+      openIcon.classList.toggle("hidden");
+      closeIcon.classList.toggle("hidden");
+    });
+
+    // Close menu when clicking navigation links
+    const mobileLinks = mobileMenu.querySelectorAll("a");
+    mobileLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+        openIcon.classList.remove("hidden");
+        closeIcon.classList.add("hidden");
+      });
+    });
+  }
+</script>
